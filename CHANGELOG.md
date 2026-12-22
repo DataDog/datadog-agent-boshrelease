@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.27.0 / 2026-12-21
+
+* [Added] Bump embedded Datadog Agent version to 7.86.2. Read more about it [here](https://github.com/DataDog/datadog-agent/blob/main/CHANGELOG.rst#7862).
+* [Added] Supervise process-agent only when it has work. See [#246](https://github.com/DataDog/datadog-agent-boshrelease/pull/246).
+
 ## 4.26.0 / 2026-09-01
 
 * [Added] Bump embedded Datadog Agent version to 7.80.4. Read more about it [here](https://github.com/DataDog/datadog-agent/blob/main/CHANGELOG.rst#7804).

@@ -10,6 +10,10 @@ dd-agent/datadog-agent-7.80.4-1.x86_64.rpm:
   size: 161214477
   object_id: 53fce801-edb6-4d20-5eec-ecd379696321
   sha: sha256:8bb7fd6d44d06ce8490e4cb33bbe1108ea90db47ed69795dda4204ac543e86c8
+dd-agent/datadog-agent-7.86.2-1.x86_64.rpm:
+  size: 159988593
+  object_id: 2a3e0fea-b373-4ac8-52ad-6f003e27ba74
+  sha: sha256:e86f4e545d323f0df81e5fde43f7fd92f8f16ced747866eb75f3432c7e26dc42
 dd-agent/datadog-agent_7.71.2-1_amd64.deb:
   size: 162951806
   object_id: 3ec1134d-a9e8-46f5-76a5-19d528f9751e
@@ -22,3 +26,7 @@ dd-agent/datadog-agent_7.80.4-1_amd64.deb:
   size: 159254598
   object_id: e304fa9c-bb46-4095-7fcf-4eef8d705400
   sha: sha256:0ae6c189734b40dab0cc778ec8bf7cd69c41a163a35d4446594296f31631727d
+dd-agent/datadog-agent_7.86.2-1_amd64.deb:
+  size: 158136314
+  object_id: 42c9613c-9d51-4b51-418b-9956d44cf1c5
+  sha: sha256:de07f582b087c0761a53c418b90d4650390f4ff44b5b696cbd607d845ba9da9e
